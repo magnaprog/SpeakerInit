@@ -6,10 +6,7 @@ Windows can leave the speakers of the Realtek ALC294 switched off, and they then
 
 ## Install
 
-The built driver is part of the [UX582 EFI](https://github.com/magnaprog/ASUS-ZenBook-Pro-Duo-15-OLED-UX582-Hackintosh). To use it in another EFI for this laptop:
-
-1. Put `SpeakerInit.efi` into `EFI/OC/Drivers`.
-2. Add it to `UEFI > Drivers` in `config.plist`, after `AudioDxe.efi`.
+The driver is part of the [UX582 EFI](https://github.com/magnaprog/ASUS-ZenBook-Pro-Duo-15-OLED-UX582-Hackintosh). To use it in another EFI for this laptop, put `SpeakerInit.efi` into `EFI/OC/Drivers` and add it to `UEFI > Drivers` in `config.plist`, after `AudioDxe.efi`.
 
 ## Build
 
@@ -19,6 +16,6 @@ The built driver is part of the [UX582 EFI](https://github.com/magnaprog/ASUS-Ze
 bash build.sh
 ```
 
-## License
+## License and disclaimer
 
-[GNU GPL v3](LICENSE)
+[GNU GPL v3](LICENSE), without any warranty. You use it at your own risk. This is an independent project, which ASUS and Apple did not make or approve.
