@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Kevin Lee. Licensed under the GNU GPL v3. See LICENSE.
+
 // SpeakerInit: give OpenCore's AudioDxe a working speaker on the UX582 (Realtek ALC294).
 // AudioDxe does not set these coefficients, so the start sound played into a silent speaker. They last until power-off, and macOS relies on them too.
 // Load after AudioDxe.efi. Any other codec is left alone.
